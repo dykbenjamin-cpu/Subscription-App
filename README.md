@@ -1,43 +1,32 @@
-# Tiny Paid App Starter
+# Tiny Paid App Starter (Manual Upload Friendly)
 
-Small Vite starter to practice shipping a paid app workflow before building your larger product.
+This project is now plain static files so you can upload directly in GitHub web UI.
+
+## Required files only
+
+- `index.html`
+- `style.css`
+- `app.js`
+
+If you upload only these three files to the root of your GitHub repo, the app will run on GitHub Pages.
 
 ## What this includes
 
-- Local username/password auth (stored in localStorage for learning)
+- Local username/password auth (localStorage)
 - Free/Pro plan gating pattern
 - Master test user override (`monkeybutt` is always Pro)
-- One Free feature (notes)
-- One Pro feature (export simulation)
-- Environment placeholders for future Supabase + Stripe integration
+- One free feature (notes)
+- One Pro-locked feature (export simulation)
 
-## Quick start
+## Test quickly
 
-1. Install dependencies:
-   - `npm install`
-2. Start dev server:
-   - `npm run dev`
-3. Open the local URL shown in terminal.
+1. Open `index.html` in your browser.
+2. Create an account and test Free mode.
+3. Sign in as `monkeybutt` to test always-Pro mode.
 
-## Testing plans
+## GitHub Pages
 
-- Sign in as `monkeybutt` to always get Pro.
-- Sign in as any other user and use **Pro Mode (local testing)** toggle.
-
-## Environment setup (next step)
-
-1. Copy `.env.example` to `.env`
-2. Fill values:
-   - `VITE_SUPABASE_URL`
-   - `VITE_SUPABASE_ANON_KEY`
-   - `VITE_STRIPE_PUBLISHABLE_KEY`
-
-## Build
-
-- `npm run build`
-- `npm run preview`
-
-## Notes
-
-- This is intentionally local-only for learning.
-- For production monetization, move auth/billing/entitlements to a backend + secure webhooks.
+1. Upload `index.html`, `style.css`, and `app.js`.
+2. In GitHub repo: **Settings → Pages**.
+3. Set source to your branch root (`/`).
+4. Save and open the published URL.
